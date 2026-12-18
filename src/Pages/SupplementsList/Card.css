@@ -1,0 +1,39 @@
+.program-card {
+    background-color: #202020 !important;
+    border: 1px solid #333 !important;
+    border-radius: 5px !important;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+    margin-top: 5vh;
+    margin-bottom: 10vh;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff5722 !important;
+}
+.program-card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.join-btn {
+    background-color: #ff5722 !important;
+    border: 2px solid #ff5722 !important;
+    color: white !important;
+    padding: 10px 10px;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background-color: transparent !important;
+    color: #ff5722 !important;
+    border-color: #ff5722 !important;
+}
+
+

@@ -1,0 +1,560 @@
+/* Hero section */
+
+.hero-section {
+    min-height: 620px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.95),
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.2)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+    padding: 100px 0;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: #ff5722;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 65px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: white;
+}
+
+.hero-content h1 span,
+.section-heading span {
+    color: #ff5722;
+}
+
+.hero-description {
+    color: #c2c2c2;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 550px;
+    margin-top: 20px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    background-color: #ff5722 !important;
+    border: 2px solid #ff5722 !important;
+    color: white !important;
+    padding: 13px 25px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: transparent !important;
+    color: #ff5722 !important;
+}
+
+.hero-outline-btn {
+    background: transparent !important;
+    border: 2px solid white !important;
+    color: white !important;
+    padding: 13px 25px;
+    font-weight: 700;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.hero-outline-btn:hover {
+    background: white !important;
+    color: black !important;
+}
+
+.hero-bottom-text {
+    position: absolute;
+    right: 30px;
+    bottom: 25px;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+
+/* ================= STATISTICS ================= */
+
+.stats-section {
+    background-color: #ff5722;
+    padding: 35px 0;
+}
+
+.stat-item {
+    padding: 15px;
+    border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-item svg {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.stat-item h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+}
+
+.stat-item p {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 0;
+    color: white;
+}
+
+
+/* ================= ABOUT SECTION ================= */
+
+.about-section {
+    background-color: #0b0b0b;
+    padding: 100px 0;
+}
+
+.about-image {
+    position: relative;
+    padding: 0 25px 25px 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.experience-box {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    background-color: #ff5722;
+    padding: 22px 30px;
+    text-align: center;
+}
+
+.experience-box h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+}
+
+.experience-box p {
+    font-size: 11px;
+    font-weight: 600;
+    margin: 0;
+    color: white;
+}
+
+.about-content {
+    padding: 20px 30px;
+}
+
+.section-heading {
+    font-family: 'Oswald', sans-serif;
+    color: white;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.about-description,
+.choose-description {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.about-features {
+    margin: 25px 0;
+}
+
+.about-features p {
+    color: #ddd;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-features svg {
+    color: #ff5722;
+    margin-right: 12px;
+}
+
+.about-btn {
+    background-color: #ff5722 !important;
+    border: 2px solid #ff5722 !important;
+    color: white !important;
+    padding: 12px 22px;
+    font-weight: 600;
+    border-radius: 3px;
+}
+
+.about-btn:hover {
+    background: transparent !important;
+    color: #ff5722 !important;
+}
+
+
+/* ================= PROGRAMS SECTION ================= */
+
+.programs-section {
+    background-color: #151515;
+    padding: 100px 0;
+}
+
+.section-header {
+    max-width: 650px;
+    margin: auto;
+}
+
+.section-header p:last-child {
+    color: #aaa;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.program-card {
+    background-color: #202020 !important;
+    border: 1px solid #333 !important;
+    border-radius: 5px !important;
+    overflow: hidden;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.program-card:hover {
+    transform: translateY(-10px);
+    border-color: #ff5722 !important;
+}
+
+.program-card img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.program-card .card-body {
+    padding: 25px 20px;
+}
+
+.program-icon {
+    color: #ff5722;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.program-card .card-title {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.program-card .card-text {
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ================= WHY CHOOSE US ================= */
+
+.choose-section {
+    background-color: #0b0b0b;
+    padding: 100px 0;
+}
+
+.choose-feature {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.choose-feature > svg {
+    color: #ff5722;
+    font-size: 28px;
+    min-width: 30px;
+    margin-top: 5px;
+}
+
+.choose-feature h5 {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.choose-feature p {
+    color: #999;
+    font-size: 13px;
+}
+
+.choose-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+
+/* ================= CTA SECTION ================= */
+
+.cta-section {
+    padding: 90px 0;
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.85),
+            rgba(0,0,0,0.85)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600")
+        center/cover no-repeat;
+}
+
+.cta-section h2 {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.cta-section h2 span {
+    color: #ff5722;
+}
+
+.cta-section p:not(.section-subtitle) {
+    color: #bbb;
+    font-size: 14px;
+    margin: 20px 0 30px;
+}
+
+/* Fitness Activities Carousel */
+
+.fitness-carousel-section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin: 40px 6%;
+}
+
+.fitness-carousel {
+    display: flex;
+    gap: 25px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.fitness-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.fitness-card {
+    min-width: 375px;
+    height: 250px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.fitness-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.fitness-card-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 20px;
+
+    background: linear-gradient(
+        transparent 40%,
+        rgba(0, 0, 0, 0.8)
+    );
+}
+
+.fitness-card-overlay h4 {
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.fitness-arrow {
+    position: absolute;
+    z-index: 2;
+    background: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    padding: 5px 10px;
+}
+
+.fitness-arrow.left {
+    left: -40px;
+}
+
+.fitness-arrow.right {
+    right: -40px;
+}
+
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 991px) {
+
+    .hero-content h1 {
+        font-size: 52px;
+    }
+
+    .about-content {
+        padding: 40px 0 0;
+    }
+
+    .choose-image {
+        margin-top: 40px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        min-height: 550px;
+        padding: 80px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .hero-btn,
+    .hero-outline-btn {
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+    .hero-bottom-text {
+        display: none;
+    }
+
+    .stats-section {
+        padding: 20px 0;
+    }
+
+    .stat-item {
+        border-right: none;
+        margin: 10px 0;
+    }
+
+    .stat-item h2 {
+        font-size: 26px;
+    }
+
+    .stat-item p {
+        font-size: 10px;
+    }
+
+    .about-section,
+    .programs-section,
+    .choose-section {
+        padding: 65px 0;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .section-heading {
+        font-size: 34px;
+    }
+
+    .cta-section {
+        padding: 70px 15px;
+    }
+
+    .cta-section h2 {
+        font-size: 35px;
+    }
+
+    .choose-image img {
+        height: 350px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 33px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-btn,
+    .hero-outline-btn {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .fitness-card {
+        min-width: 280px;
+        height: 200px;
+    }
+
+    .fitness-carousel-section {
+        margin: 30px 12%;
+    }
+}

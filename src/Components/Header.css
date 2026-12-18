@@ -1,0 +1,149 @@
+/* Main Navbar */
+
+.gym-navbar {
+    background-color: #0b0b0b;
+    padding: 18px 0;
+    border-bottom: 1px solid #292929;
+    z-index: 1000;
+}
+
+
+/* Logo */
+
+.gym-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    color: #ff5722;
+    font-size: 38px;
+}
+
+.logo-text h3 {
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.logo-text span {
+    color: #ff5722;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+/* Navigation Links */
+
+.gym-nav-links {
+    gap: 20px;
+    align-items: center;
+}
+
+.gym-nav-links .nav-link {
+    color: #ffffff !important;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.gym-nav-links .nav-link:hover {
+    color: #ff5722 !important;
+}
+
+
+/* Dropdown */
+
+.gym-nav-links .dropdown-menu {
+    background-color: #171717;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 8px;
+    margin-top: 15px;
+}
+
+.gym-nav-links .dropdown-item {
+    color: #ffffff;
+    padding: 10px 15px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.gym-nav-links .dropdown-item:hover {
+    background-color: #ff5722;
+    color: white;
+}
+
+
+/* Join Now Button */
+
+.join-btn {
+    background-color: #ff5722 !important;
+    border: 2px solid #ff5722 !important;
+    color: white !important;
+    padding: 11px 23px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    background-color: transparent !important;
+    color: #ff5722 !important;
+    border-color: #ff5722 !important;
+}
+
+
+/* Mobile Toggle */
+
+.custom-toggler {
+    border: 1px solid #ff5722 !important;
+}
+
+.custom-toggler:focus {
+    box-shadow: none !important;
+}
+
+.custom-toggler .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 991px) {
+
+    .gym-navbar {
+        padding: 14px 0;
+    }
+
+    .gym-nav-links {
+        align-items: flex-start;
+        gap: 5px;
+        margin-top: 20px;
+    }
+
+    .gym-nav-links .nav-link {
+        padding: 10px 0;
+    }
+
+    .header-btn {
+        margin: 15px 0;
+    }
+
+    .join-btn {
+        width: 100%;
+    }
+
+    .gym-nav-links .dropdown-menu {
+        margin-top: 5px;
+    }
+
+}
